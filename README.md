@@ -39,6 +39,8 @@ A lightweight C# wrapper that lets **AMD Software: Adrenalin Edition** hook the 
   - Exiting Xbox Mode does **not** yet automatically terminate Eyefinity. After exiting, open **AMD Software: Adrenalin Edition → Display** (Settings icon → Display) and click **"Discard Eyefinity"** (or end `XboxMode.exe` in Task Manager if still running).
 
 ---
+## 🎥 Video Showcase
+https://youtu.be/mzYXuh1W86c
 
 ## 🛠️ Building From Source
 
