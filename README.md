@@ -2,7 +2,12 @@
 
 A lightweight C# wrapper that lets **AMD Software: Adrenalin Edition** hook the **Windows 11 Full Screen Experience (`Win + F11`)** to automatically merge multi-monitor setups using **AMD Eyefinity**.
 
-> **NOTE:** This is a **`V0.0.0.1`** proof-of-concept release provided **as-is**. It is shared openly so more experienced hands can take over, refine the exit hook/teardown behavior, and expand functionality. You are explicitly permitted and encouraged to fork, modify, and redistribute this project.
+> **NOTE:** This is a **`V0.0.0.1`** proof-of-concept release provided **as-is**. It is shared openly so more experienced hands, modders, Microsoft/Xbox, or AMD can take over, refine the exit hook/teardown behavior, and expand functionality. You are explicitly permitted and encouraged to fork, modify, and redistribute this project.
+
+---
+
+## 🎥 Video Showcase
+https://youtu.be
 
 ---
 
@@ -26,21 +31,19 @@ A lightweight C# wrapper that lets **AMD Software: Adrenalin Edition** hook the 
    - Browse to and select **`XboxMode.exe`**.
    - Click on the newly added profile in Adrenalin and toggle **"Launch with AMD Eyefinity"** to **On**.
 
-3. **Pin to Taskbar (Optional):**
-   - Right-click **`XboxMode.exe`** in File Explorer and select **"Pin to taskbar"** for one-click access.
+3. **Pin to Taskbar (Recommended):**
+   - Right-click **`XboxMode.exe`** in File Explorer and select **"Pin to taskbar"** for one-click launch and easy closing on exit.
 
 ---
 
 ## 🕹️ How to Use & Known PoC Limitations
 
 - **Launch:** Click **`XboxMode.exe`**. Adrenalin will merge your displays via Eyefinity, and Windows will enter Xbox Full Screen Experience (`Win + F11`).
-- **Exit:** If the primary display fails to revert automatically, press **`Win + F11`** to exit Xbox Mode.
+- **Exit:** Press **`Win + F11`** to exit Xbox Mode.
 - **Known Proof of Concept Limitation (`V0.0.0.1`):**
-  - Exiting Xbox Mode does **not** yet automatically terminate Eyefinity. After exiting, open **AMD Software: Adrenalin Edition → Display** (Settings icon → Display) and click **"Discard Eyefinity"** (or end `XboxMode.exe` in Task Manager if still running).
+  - Exiting Xbox Mode does **not** yet automatically close `XboxMode.exe` or terminate Eyefinity. After exiting Xbox Mode, close the pinned **`XboxMode.exe`** window from your taskbar (or open **AMD Software: Adrenalin Edition → Settings → Display** and click **"Discard Eyefinity"**) to return to your standard extended desktop.
 
 ---
-## 🎥 Video Showcase
-https://youtu.be/mzYXuh1W86c
 
 ## 🛠️ Building From Source
 
